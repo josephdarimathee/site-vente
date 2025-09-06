@@ -1,0 +1,244 @@
+/* === Styles globaux pour toutes les tables et h1 === */
+table {
+  width: 95%;
+  margin: 30px auto 50px auto;
+  border-collapse: collapse;
+  background: #fff;
+  border-radius: 12px;
+  box-shadow: 0 2px 16px #0033FF11;
+  overflow: hidden;
+}
+th {
+  background: linear-gradient(90deg,#0033FF 60%,#03CCFF 100%);
+  color: #fff;
+  font-size: 1.1rem;
+  font-weight: 700;
+  padding: 16px 8px;
+  border: none;
+}
+td {
+  padding: 12px 8px;
+  border-bottom: 1px solid #e0e7ff;
+  color: #222;
+  font-size: 1rem;
+}
+tr:last-child td { border-bottom: none; }
+tr:nth-child(even) { background: #f7faff; }
+tr:hover { background: #e3f2fd; }
+
+h1 {
+  text-align: center;
+  font-size: 2.2rem;
+  color: #0033FF;
+  margin: 40px 0 20px 0;
+  font-weight: 800;
+  letter-spacing: 1px;
+  font-family: 'Poppins', Arial, sans-serif;
+}
+@media (max-width: 800px) {
+  table, th, td { font-size: 0.95rem; }
+  th, td { padding: 8px 4px; }
+  h1 { font-size: 1.5rem; }
+}
+@media (max-width: 500px) {
+  table, th, td { font-size: 0.85rem; }
+  th, td { padding: 6px 2px; }
+  h1 { font-size: 1.1rem; }
+}
+@font-face {
+  font-family: 'police';
+  src: url('../fonts/Poppins/Poppins-Thin.ttf') format('truetype');
+  font-weight: 100;
+  font-style: normal;
+}
+
+@font-face {
+  font-family: 'police';
+  src: url('../fonts/Poppins/Poppins-ExtraLight.ttf') format('truetype');
+  font-weight: 200;
+  font-style: normal;
+}
+
+@font-face {
+  font-family: 'police';
+  src: url('../fonts/Poppins/Poppins-Light.ttf') format('truetype');
+  font-weight: 300;
+  font-style: normal;
+}
+
+@font-face {
+  font-family: 'police';
+  src: url('../fonts/Poppins/Poppins-Regular.ttf') format('truetype');
+  font-weight: 400;
+  font-style: normal;
+}
+
+@font-face {
+  font-family: 'police';
+  src: url('../fonts/Poppins/Poppins-Medium.ttf') format('truetype');
+  font-weight: 500;
+  font-style: normal;
+}
+
+@font-face {
+  font-family: 'police';
+  src: url('/fonts/Poppins/Poppins-SemiBold.ttf') format('truetype');
+  font-weight: 600;
+  font-style: normal;
+}
+
+@font-face {
+  font-family: 'police';
+  src: url('../fonts/Poppins/Poppins-Bold.ttf') format('truetype');
+  font-weight: 700;
+  font-style: normal;
+}
+
+@font-face {
+  font-family: 'police';
+  src: url('../fonts/Poppins/Poppins-ExtraBold.ttf') format('truetype');
+  font-weight: 800;
+  font-style: normal;
+}
+
+@font-face {
+  font-family: 'police';
+  src: url('../fonts/Poppins/Poppins-Black.ttf') format('truetype');
+  font-weight: 900;
+  font-style: normal;
+}
+
+body {
+  font-family: 'police';
+}
+
+#hero {
+  background-image: url("../img/bg/bge.jpg");
+  background-repeat: no-repeat;
+  background-size: cover;
+  background-position: center;
+}
+
+#hero-produit {
+  background-image: url("../img/blog-8.jpg");
+  background-repeat: no-repeat;
+  background-size: cover;
+  background-position: center;
+}
+
+#hero-panier {
+  background-image: url("../img/blog-4.jpg");
+  background-repeat: no-repeat;
+  background-size: cover;
+  background-position: center;
+}
+
+#hero-about {
+  background-image: url("../img/bg/wrib.jpg");
+  background-repeat: no-repeat;
+  background-size: cover;
+  background-position: center;
+}
+
+#hero-contact {
+  background-image: url("../img/bg/background.jpg");
+  background-repeat: no-repeat;
+  background-size: cover;
+  background-position: center;
+}
+#hero-commande {
+  background-image: url("../img/bg/background.jpg");
+  background-repeat: no-repeat;
+  background-size: cover;
+  background-position: center;
+}
+#hero-galerie {
+  background-repeat: no-repeat;
+  background-size:cover;
+  background-position: center;
+}
+
+.fadeUp {
+  opacity: 0;
+  transform: translateY(100px);
+}
+
+.scaleUp {
+  scale: 0;
+}
+
+.slideUp {
+  transform: translateY(100px);
+}
+.rotatePrice {
+  transform: rotate(160deg);
+  scale:2
+}
+
+.slideLeft {
+  transform: translateX(-200px);
+  z-index: -1;
+  opacity: 0;
+}
+
+.slideRight {
+  transform: translateX(200px);
+  z-index: -1;
+  opacity: 0;
+}
+
+/* Styles pour le badge utilisateur fixe */
+.user-badge {
+  position: fixed;
+  top: 12px;
+  right: 12px;
+  background: rgba(0,0,0,0.75);
+  color: #fff;
+  padding: 8px 12px;
+  border-radius: 999px;
+  z-index: 9999;
+  font-weight: 700;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+.user-badge i { color: #03CCFF; }
+.user-badge form { margin: 0; }
+.user-badge button {
+  background: transparent;
+  border: 1px solid rgba(255,255,255,0.2);
+  color: #fff;
+  padding: 6px 10px;
+  border-radius: 999px;
+  cursor: pointer;
+  font-weight: 600;
+  margin-left: 8px;
+}
+.user-badge button:hover { background: rgba(255,255,255,0.06); }
+
+/* Responsive behaviour: on small screens show compact icon-only badge */
+.user-badge .user-name { display: inline-block; }
+.user-badge .user-actions { display: inline-flex; align-items:center; }
+
+@media (max-width: 640px) {
+  .user-badge {
+    right: 8px;
+    top: 8px;
+    padding: 6px 8px;
+    gap: 8px;
+    font-size: 14px;
+  }
+  /* show icon only to save space, reveal full name on hover/focus */
+  .user-badge .user-name { display: none; }
+  .user-badge:hover .user-name, .user-badge:focus-within .user-name { display: inline-block; }
+}
+
+/* Accessibility small tweak */
+.user-badge { transition: transform .12s ease, opacity .12s ease; }
+.user-badge.hidden { display: none !important; }
+
+/* Styles spécifiques pour administrateur */
+.user-badge-admin { box-shadow: 0 4px 20px rgba(0,0,0,0.3); border: 1px solid rgba(255,255,255,0.06); }
+.user-badge-admin button { background: #03CCFF; color: #000; border-color: transparent; }
+.user-badge-admin a button { background: #ffd54d; color: #000; border-color: transparent; }
+
